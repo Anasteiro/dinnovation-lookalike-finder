@@ -10,7 +10,7 @@ Upload a client list → discover who your ideal customers really are → get a 
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-TypeScript-61DAFB?logo=react&logoColor=black)
 ![Offline](https://img.shields.io/badge/runs-100%25%20offline-2ea44f)
-![Tests](https://img.shields.io/badge/tests-57%20backend%20%C2%B7%2049%20frontend-brightgreen)
+![Tests](https://img.shields.io/badge/tests-108%20backend%20%C2%B7%2049%20frontend-brightgreen)
 ![Deterministic](https://img.shields.io/badge/output-reproducible-blueviolet)
 
 <img src="docs/img/overview.png" alt="Analysis overview: 3 ideal-customer profiles found in 24,424 businesses in 2 seconds" width="900">
@@ -131,7 +131,7 @@ python run.py evalproduct --data data      # hold-out accuracy of the production
 python run.py consistency --data data      # proves identical output across runs
 python run.py redteam --data data          # security report for the chatbot
 python run.py check                        # environment self-check
-python -m pytest -q                        # 57 backend tests
+python -m pytest -q                        # 108 backend tests
 ```
 
 ### Output files
